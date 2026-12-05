@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HowToVoteInAustin.org//Runoff Election 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austin Run-off Election
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:runoff-2026-early-voting@howtovoteinaustin.org
+DTSTAMP:20261205T172639Z
+SUMMARY:Vote in the Run-off Election
+DTSTART;TZID=America/Chicago:20261130T070000
+DTEND;TZID=America/Chicago:20261130T190000
+RRULE:FREQ=DAILY;UNTIL=20261208T130000Z
+EXDATE;TZID=America/Chicago:20261206T070000
+LOCATION:Any Travis County vote center (see link in Description).
+DESCRIPTION:Remember to bring ID.  You can vote at any Travis County Vote C
+ enter.  This website has a map of all locations: https://votetravis.gov/cu
+ rrent-election-information/current-election/
+URL:https://votetravis.gov/current-election-information/current-election/
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vote in the Run-off Election
+TRIGGER;RELATED=START:PT10H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:runoff-2026-early-voting-sunday@howtovoteinaustin.org
+DTSTAMP:20261205T172639Z
+SUMMARY:Vote in the Run-off Election
+DTSTART;TZID=America/Chicago:20261206T120000
+DTEND;TZID=America/Chicago:20261206T180000
+LOCATION:Any Travis County vote center (see link in Description).
+DESCRIPTION:Remember to bring ID.  You can vote at any Travis County Vote C
+ enter.  This website has a map of all locations: https://votetravis.gov/cu
+ rrent-election-information/current-election/
+URL:https://votetravis.gov/current-election-information/current-election/
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vote in the Run-off Election
+TRIGGER;RELATED=START:PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:runoff-2026-election-day@howtovoteinaustin.org
+DTSTAMP:20261205T172639Z
+SUMMARY:Vote in the Run-off Election (LAST DAY!!!)
+DTSTART;TZID=America/Chicago:20261212T070000
+DTEND;TZID=America/Chicago:20261212T190000
+LOCATION:Any Travis County vote center (see link in Description).
+DESCRIPTION:Remember to bring ID.  You can vote at any Travis County Vote C
+ enter.  This website has a map of all locations: https://votetravis.gov/cu
+ rrent-election-information/current-election/
+URL:https://votetravis.gov/current-election-information/current-election/
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vote in the Run-off Election
+TRIGGER;RELATED=START:PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vote in the Run-off Election
+TRIGGER;RELATED=START:PT5H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vote in the Run-off Election
+TRIGGER;RELATED=START:PT10H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
